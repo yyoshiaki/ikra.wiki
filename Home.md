@@ -1,1 +1,1 @@
-Welcome to the auto_counttable_maker wiki!
+Welcome to the ikra wiki!
